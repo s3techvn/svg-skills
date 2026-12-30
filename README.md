@@ -39,3 +39,7 @@ The same skill is served at https://svg.s3tech.vn/skills/svg-editor/ (and as one
 ---
 
 **Tiếng Việt.** Bộ skill cho AI agent dùng trình vẽ SVG miễn phí tại [svg.s3tech.vn](https://svg.s3tech.vn/): vẽ, sửa, tạo chuyển động và xuất SVG, PNG, PDF, ICO, bộ biểu tượng iOS/Android, GIF, MP4, Lottie; tạo link để người dùng mở bản vẽ và sửa tiếp. Cài cho Claude Code: chép thư mục `skills/svg-editor` vào `~/.claude/skills/`.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The skill drives the SVG editor at svg.s3tech.vn; the editor itself is a separate S3Tech service.
